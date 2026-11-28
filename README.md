@@ -259,3 +259,7 @@ Because it dereferenced a pointer it inherited without ever asking where it came
 Why is the Ballr compiler such a good listener?
 
 Because it takes everything you pipe at it through stdin, never interrupts until you're done, and only then tells you everything you got wrong. 🎧
+
+Why was entity_test.blr so nervous before its big day?
+
+Everyone else got to be a game, and it was the only one who showed up to a test. 📝
