@@ -259,3 +259,7 @@ Because it dereferenced a pointer it inherited without ever asking where it came
 Why is the Ballr compiler such a good listener?
 
 Because it takes everything you pipe at it through stdin, never interrupts until you're done, and only then tells you everything you got wrong. 🎧
+
+Why is the `utringbuffer` in the Ballr runtime so bad at holding a grudge?
+
+It only has room for so many — once it is full, every new grievance overwrites the oldest one. 💍
